@@ -172,7 +172,7 @@ STATS:
         BACKGROUND_IMAGE: background.png
   DISK:
     INTERVAL: 10
-    MOUNT_POINT: /var
+    MOUNT_POINT: /etc
     USED:
       GRAPH:
         SHOW: True
